@@ -78,7 +78,7 @@
 ## ⭐ Recent Projects
 
 <!--RECENT:start-->
-<!-- updated 2026-12-11 -->
+<!-- updated 2026-12-12 -->
 <div align="center">
   <a href="https://github.com/Livicianaa/Metro-Last-Light-Turkce-Yama"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=Metro-Last-Light-Turkce-Yama&theme=tokyonight&hide_border=true" width="47%" alt="Metro-Last-Light-Turkce-Yama"/></a>
   <a href="https://github.com/Livicianaa/Kevin"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=Kevin&theme=tokyonight&hide_border=true" width="47%" alt="Kevin"/></a>
