@@ -80,10 +80,10 @@
 <!--RECENT:start-->
 <!-- updated 2026-12-20 -->
 <div align="center">
-  <a href="https://github.com/Livicianaa/liviciana-launcher"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=liviciana-launcher&theme=tokyonight&hide_border=true" width="47%" alt="liviciana-launcher"/></a>
-  <a href="https://github.com/Livicianaa/Metro-Last-Light-Turkce-Yama"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=Metro-Last-Light-Turkce-Yama&theme=tokyonight&hide_border=true" width="47%" alt="Metro-Last-Light-Turkce-Yama"/></a>
-  <br>
   <a href="https://github.com/Livicianaa/Kevin"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=Kevin&theme=tokyonight&hide_border=true" width="47%" alt="Kevin"/></a>
+  <a href="https://github.com/Livicianaa/liviciana-launcher"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=liviciana-launcher&theme=tokyonight&hide_border=true" width="47%" alt="liviciana-launcher"/></a>
+  <br>
+  <a href="https://github.com/Livicianaa/Metro-Last-Light-Turkce-Yama"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=Metro-Last-Light-Turkce-Yama&theme=tokyonight&hide_border=true" width="47%" alt="Metro-Last-Light-Turkce-Yama"/></a>
   <a href="https://github.com/Livicianaa/handsfree-voice"><img src="https://github-stats-extended.vercel.app/api/pin/?username=Livicianaa&repo=handsfree-voice&theme=tokyonight&hide_border=true" width="47%" alt="handsfree-voice"/></a>
 </div>
 <!--RECENT:end-->
